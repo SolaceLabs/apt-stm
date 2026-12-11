@@ -1,15 +1,15 @@
 Package: stm
-Version: 1.0.0
+Version: 1.0.1
 Maintainer: SolaceCommunity <community@solace.dev>
 Depends: libc6
 Architecture: amd64
 Homepage: http://solace.dev
 Priority: 0
 Section: utils
-Filename: pool/main/s/stm/stm_1.0.0_amd64.deb
-Size: 34294938
-SHA256: d18a29d2afce12006080205932ce8f80e42473242cb5fb0aef35815a92d33b05
-SHA1: 1295b3a324080552f4f7b06bd76c190ffc2bd255
-MD5sum: 970ca7c37c3d7f67ec554974aaa43c00
+Filename: pool/main/s/stm/stm_1.0.1_amd64.deb
+Size: 34241756
+SHA256: a6b5954bc6807253eae7a37eb613a7f127f8535d084951da7c165a239cf915cb
+SHA1: 451fa953593af07e00059bca729cacca3b2612a4
+MD5sum: ba8da90c0477b8441aa784f9cb09b585
 Description: This is a command line tool to help you get started with Solace PubSub+ Event Broker
 
