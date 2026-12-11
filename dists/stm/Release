@@ -3,19 +3,19 @@ Label: Solace CLI tool
 Suite: stable
 Codename: stm
 Version: 0.0.49
-Date: Fri, 11 Dec 2026 19:47:53 UTC
+Date: Fri, 11 Dec 2026 21:37:46 UTC
 Architectures: amd64
 Components: main
 Description: This is a command line tool to help you get started with Solace PubSub+ Event Broker
 MD5Sum:
- 71f14f68d6c113d2c00a4d42466d159b 490 main/binary-amd64/Packages
- 6ffc9b654bf68898692c6d26f395ca7a 371 main/binary-amd64/Packages.gz
+ 08c5c36833b761bb3e98292fc8b3c6c3 490 main/binary-amd64/Packages
+ 3a4bc3051ecea7879dc9c795b43ee763 370 main/binary-amd64/Packages.gz
  fcbc4d18fd460c4a0a72befb89327794 216 main/binary-amd64/Release
 SHA1:
- 8a99c833151742c4dfb3d9e6aec20814f75a6334 490 main/binary-amd64/Packages
- e5610211c88a9043aa89090278888869672cf8be 371 main/binary-amd64/Packages.gz
+ 94723449cc5944fc9bd9710127dad016df915787 490 main/binary-amd64/Packages
+ 314b58e47020b3b048dd3a418dffc4034749a793 370 main/binary-amd64/Packages.gz
  764edc09a07b6d0d470853ff1f7ac4b253a8335d 216 main/binary-amd64/Release
 SHA256:
- a7f0193b2ec2fb49336f73b813e7257a9fcaf61b99d0290a020702f870d98e77 490 main/binary-amd64/Packages
- e98dd416789d61070cf8d3f7c5f31d0f72eb64c8ac34a2feb1e3aa7fb594c8f2 371 main/binary-amd64/Packages.gz
+ 299a35291f590a45f993c8274ad8d6d8e36f5cb82d84e3dba8425de45c7739ae 490 main/binary-amd64/Packages
+ 7f0b44accf956a4bfba01c755679a6d4cccaccc9b6da5910ce7a5f971d1b79bc 370 main/binary-amd64/Packages.gz
  06e19a8019749e78c7331f8532687171e74f7926f46dc50728007b779be6a64f 216 main/binary-amd64/Release
